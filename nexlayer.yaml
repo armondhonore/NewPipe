@@ -1,0 +1,8 @@
+application:
+  name: newpipe
+  pods:
+  - name: app
+    image: node:20-alpine
+    path: /
+    servicePorts:
+    - 3000
